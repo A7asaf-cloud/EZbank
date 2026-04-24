@@ -1,0 +1,12 @@
+{
+  "name": "SmartWealth Dashboard",
+  "description": "Professional personal finance dashboard for tracking cash, stocks, savings, and pensions with OCR support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Firebase Authentication",
+    "Real-time Cloud Sync",
+    "Personal Finance Tracking",
+    "Stock Portfolio",
+    "Savings & Pension Projection"
+  ]
+}
